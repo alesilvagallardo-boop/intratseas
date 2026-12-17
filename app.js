@@ -1,0 +1,18 @@
+'use strict';
+const q=s=>document.querySelector(s), T=window.TORNEO, R=window.RESULTADOS;
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const instant=h=>new Date(T.date+'T'+h+':00+01:00').getTime(), now=()=>Date.now();
+const match=(m)=>{const s=R.partidos[m.id];return '<article class="line"><div><b>'+esc(m.a)+' · '+esc(m.b)+'</b><br><span class="tag">'+esc(m.t+' · '+m.p+' · '+m.s)+'</span></div><strong>'+(Array.isArray(s)?s.map(esc).join(' : '):s==='x'?'Cancelado':'Pendiente')+'</strong></article>'};
+q('#bloques').innerHTML=T.blocks.map(([a,b,c,d])=>'<article><b>'+esc(c)+'</b><br>'+esc(a+'–'+b)+'<br><span class="tag">'+esc(d)+'</span></article>').join('');
+q('#sport').innerHTML=['Todos',...Object.keys(T.weights)].map(s=>'<option>'+esc(s)+'</option>').join('');
+function render(){const f=q('#filter').value.trim().toLowerCase(),s=q('#sport').value;const a=T.matches.filter(m=>(s==='Todos'||m.s===s)&&(!f||(m.a+' '+m.b).toLowerCase().includes(f)));q('#partidos').innerHTML=a.map(match).join('')||'<p>No hay cruces con ese filtro.</p>'}
+q('#sport').onchange=render;q('#filter').oninput=render;render();
+function turnos(){const n=now(), playing=T.matches.filter(m=>instant(m.t)<=n&&n<instant(m.t)+m.d*60000), next=T.matches.find(m=>instant(m.t)>n);const activeBlock=T.blocks.find(([a,b])=>instant(a)<=n&&n<instant(b));const nextBlock=T.blocks.find(([a])=>instant(a)>n);let nextText='Sin más turnos';if(nextBlock&&(!next||instant(nextBlock[0])<instant(next.t)))nextText='<p>'+esc(nextBlock[0]+' · '+nextBlock[2])+'</p>';else if(next)nextText=T.matches.filter(m=>m.t===next.t).map(match).join('');q('#turnos').innerHTML='<div><h3>Ahora</h3>'+(playing.length?playing.map(match).join(''):'<p>'+esc(activeBlock?.[2]??(n<instant('08:00')?'La jornada aún no ha empezado':'Jornada terminada'))+'</p>')+'</div><div><h3>Siguiente turno</h3>'+nextText+'</div>'}
+turnos();setInterval(turnos,15000);
+const rows=[], totals=[0,0], fmt=x=>x.toLocaleString('es-ES',{maximumFractionDigits:2});function out(label,p){if(p){p.forEach((v,i)=>totals[i]+=v);rows.push([label,...p.map(fmt)])}else rows.push([label,'Pendiente','Pendiente'])}
+for(const [sport,w] of Object.entries(T.weights)){const m=T.matches.filter(x=>x.s===sport),s=m.map(x=>R.partidos[x.id]).filter(Array.isArray);if(!s.length){out(sport);continue}const wins=[0,0], points=[0,0];for(const [a,b] of s){wins[0]+=a===b?.5:Number(a>b);wins[1]+=a===b?.5:Number(b>a);points[0]+=a;points[1]+=b}const best=points[0]+points[1];out(sport+' ('+s.length+'/'+m.length+')',wins.map((v,i)=>w*(2/3*v/s.length+1/3*(best?points[i]/best:.5))))}
+for(const [k,s] of [['individual','Natación · 25 m'],['relevo','Natación · relevo']]){const v=R.extras[k];out(s,v==='1'?[3,0]:v==='2'?[0,3]:v==='e'?[1.5,1.5]:null)}
+out('Animación · 20',R.extras.animacion);out('Compañerismo · 10',R.extras.companerismo);
+const p=Object.values(R.extras.participacion??{});out('Participación · 10',p.length?T.counts.map((n,i)=>10*p.reduce((x,y)=>x+y[i],0)/p.length/n):null);
+q('#tabla').innerHTML='<p>'+esc(R.updated?'Publicación por bloques · '+new Date(R.updated).toLocaleString('es-ES',{timeZone:'Europe/Madrid'}):'Aún no hay resultados publicados.')+'</p><table><thead><tr><th>Concepto</th><th>1.º</th><th>2.º</th></tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')+'<tr><th>Total provisional</th>'+totals.map(x=>'<th>'+esc(R.updated?fmt(x):'—')+'</th>').join('')+'</tr></tbody></table>';
+q('#normativa').innerHTML=T.rules.map(([h,p])=>'<details><summary>'+esc(h)+'</summary><p>'+esc(p)+'</p></details>').join('');
