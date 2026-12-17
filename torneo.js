@@ -1,11 +1,11 @@
 window.TORNEO = {
   "date": "2026-12-18",
   "weights": {
-    "Voleibol": 12,
-    "Baloncesto": 12,
-    "Pádel": 6,
-    "Balonmano": 12,
-    "Fútbol sala": 12
+    "Voleibol": 10,
+    "Baloncesto": 10,
+    "Pádel": 10,
+    "Balonmano": 10,
+    "Fútbol sala": 10
   },
   "counts": [
     27,
@@ -413,36 +413,96 @@ window.TORNEO = {
   ],
   "rules": [
     [
-      "Resultados",
-      "La organización valida cada resultado. Si una prueba está pendiente o se cancela, no se registra como cero."
+      "Cómo se ganan los 100 puntos",
+      "Deporte 60 · Animación 20 · Compañerismo 10 · Participación 10. Solo se publican resultados validados. Un encuentro pendiente o cancelado no se anota como 0–0."
     ],
     [
-      "Deporte · 60",
-      "Cada modalidad de pista reparte dos tercios por partidos y un tercio por lo anotado. Un empate vale media victoria. Natación vale 6: 3 individual y 3 relevo."
+      "Deporte · 10 puntos por modalidad",
+      "Voleibol, baloncesto, pádel, balonmano, fútbol sala y natación valen 10 puntos cada uno. En los deportes con partidos, dos tercios se reparten por victorias y un tercio por lo anotado: tantos, puntos, juegos o goles. Un empate vale media victoria a cada curso."
     ],
     [
-      "Participación · 10",
-      "Cada alumno cuenta una sola vez por deporte si juega o cumple un rol acordado. Se divide por el tamaño de la clase (27 y 19) y se promedian las modalidades disputadas. Una media del 80 % da 8 puntos. El profesorado no cuenta en ese porcentaje."
+      "Cuánto vale cada partido",
+      "Si se disputan los cuatro cruces, cada victoria de vóley, baloncesto, balonmano o fútbol sala aporta aproximadamente 1,67 puntos del bloque de victorias; un empate, 0,83 para cada curso. En pádel, si se disputan los 24, una victoria aporta 0,28 puntos; un empate, 0,14 para cada curso. El resto se reparte al sumar todo lo anotado en la modalidad: no hay un extra fijo por gol o juego. El marcador es provisional mientras quedan partidos; si hay cancelaciones, el reparto final se calcula sobre los disputados."
     ],
     [
-      "Animación · 20 y compañerismo · 10",
-      "El profesorado valida la animación respetuosa, la deportividad, la inclusión y el cuidado del material."
+      "Natación · 5 + 5",
+      "5 puntos por el 25 m libre individual (mejor promedio de tiempos del curso) y 5 por el relevo 4 × 25 m. Si empatan, 2,5 para cada curso en esa prueba."
+    ],
+    [
+      "Animación · 28 retos, 1 punto por reto",
+      "Durante toda la jornada podéis completar los retos en cualquier orden, sin elegirlos de antemano. Cada reto completado y validado suma 1 punto por curso, una sola vez. Máximo: 20 puntos por curso. No interrumpáis partidos ni ocupéis la pista sin permiso."
+    ],
+    [
+      "Cómo se valida un reto",
+      "Avisad al profesorado para que lo observe o enseñadle una foto o un vídeo breve por el canal interno que indique el centro, solo si está permitida la grabación. No se publica nada en la web. Sin autorización para grabar, basta la observación directa. El profesorado anota curso, número de reto y validación. En piscina y vestuarios, validación directa, sin grabar."
+    ],
+    [
+      "Generales · 01–04",
+      "01 Grada activa: guiad una secuencia breve de apoyo. 02 Coreografía: enseñad un movimiento sencillo y repetidlo juntos en una pausa. 03 Cántico propio: estrenad un estribillo respetuoso. 04 Identidad: cread una pancarta o emblema y presentadlo en 20 segundos."
+    ],
+    [
+      "Generales · 05–08",
+      "05 Narración exprés: describid en 30 segundos una buena jugada de cada curso. 06 Minijuego de grada: dirigid un juego de un minuto, con una sola consigna. 07 Foto fija: al menos cuatro personas representan una jugada congelada y el público adivina el deporte; sin cámara. 08 Bienvenida: presentad a los dos equipos con el mismo entusiasmo."
+    ],
+    [
+      "Generales · 09–12",
+      "09 Trivial relámpago: plantead tres preguntas deportivas y dad las respuestas. 10 Mímica: el público debe adivinar tres acciones deportivas. 11 Reflejos sin moverse: guiad una secuencia de señales con las manos, sin desplazamientos. 12 Pasaporte de la grada: diseñad una tarjeta de tres acciones rápidas y guiad a un grupo para completarlas."
+    ],
+    [
+      "Generales · 13–16",
+      "13 Ola por sectores: coordinad una ola sentada de un lado al otro. 14 Historia encadenada: cuatro voces cuentan una jugada imaginaria, una frase cada una. 15 Duelo amistoso de ritmos: haced un patrón de palmas que el otro curso pueda repetir. 16 Premio del público: recoged propuestas y anunciad una mención simbólica a un gesto o jugada de cada curso."
+    ],
+    [
+      "Voleibol · 17–18",
+      "17 Tres toques: representad desde fuera de pista recepción, colocación y ataque; la grada identifica cada gesto. 18 Punto de película: en una pausa, narrad un intercambio en tres frases y dad crédito a ambos equipos."
+    ],
+    [
+      "Baloncesto · 19–20",
+      "19 Pizarra táctica exprés: dibujad tres movimientos de una jugada inventada y enseñadla a la grada en 30 segundos. 20 Adivina la infracción: representad dos gestos arbitrales fuera de pista; el público dice qué significan."
+    ],
+    [
+      "Pádel · 21–22",
+      "21 Guía de pista: explicad a quienes esperan cómo localizar su pareja, hora y pista, con un ejemplo de la web. 22 ¿Qué golpe es?: representad sin pala tres golpes distintos en una zona libre y dejad que el público los adivine."
+    ],
+    [
+      "Balonmano · 23–24",
+      "23 Cuenta de tres: inventad una señal de grada para recordar la regla de los tres pasos y enseñadla en una pausa. 24 Portería de aplausos: haced una presentación de 20 segundos reconociendo una parada o buena defensa de cada curso."
+    ],
+    [
+      "Fútbol sala · 25–26",
+      "25 Pase invisible: cuatro personas representan en el sitio una jugada colectiva de tres pases y la grada identifica el orden. 26 Crónica del pase decisivo: contad un gol destacando la acción de quien asistió o recuperó el balón, no solo el remate."
+    ],
+    [
+      "Natación · 27–28",
+      "27 Presentación del relevo: antes de competir, presentad a los dos cursos y explicad el 4 × 25 en una frase. 28 Apoyo sincronizado: coordinad un gesto silencioso de apoyo desde la zona autorizada y un aplauso final cuando lo indique el profesorado. No os acerquéis al borde ni grabéis."
+    ],
+    [
+      "Compañerismo · hasta 10 puntos",
+      "Hasta 5 por respeto y deportividad: aceptar decisiones, cuidar el trato y ayudar a rivales. Hasta 5 por inclusión y cuidado del material: dar oportunidades, ayudar a quien lo necesita y dejar el espacio recogido. En cada criterio, 0 si no se observa, 1–2 si es puntual, 3–4 si es habitual y 5 si se mantiene durante la jornada. Lo valida el profesorado."
+    ],
+    [
+      "Participación · hasta 10 puntos",
+      "Cuenta jugar o cumplir un rol acordado (arbitraje, crono, mesa o apoyo asignado). Cada alumno cuenta una sola vez por deporte. Se utiliza el porcentaje sobre su clase (27 en 1.º, 19 en 2.º) y se hace la media de los deportes disputados. Una media del 80 % son 8 puntos. El profesorado no cuenta en el porcentaje."
+    ],
+    [
+      "Voleibol y baloncesto",
+      "15 minutos de juego. En vóley se juega a 15 tantos o hasta que termine el turno. En baloncesto, tiempo corrido. Se anotan todos los tantos y puntos."
     ],
     [
       "Pádel",
       "15 minutos de juego y 3 de relevo. Cruces de 1.º contra 2.º, sin eliminatorias. La siguiente pareja espera preparada fuera de pista. Se registran los juegos cerrados."
     ],
     [
-      "Voleibol y baloncesto",
-      "15 minutos de juego. Vóley: set a 15 o hasta que termine el turno. Baloncesto: tiempo corrido. Se anotan todos los tantos y puntos."
-    ],
-    [
       "Balonmano y fútbol sala",
       "8 minutos de juego y 2 de relevo. Tiempo corrido. Sin entradas deslizantes en fútbol ni agarres o empujones en balonmano."
     ],
     [
-      "Natación",
-      "25 m libre individual: se compara el tiempo medio por curso. Relevo 4 × 25 m libre: un equipo por curso. Las salidas las indica el profesorado."
+      "Natación · formato",
+      "25 m libre individual y relevo 4 × 25 m. Las salidas las indica el profesorado."
     ]
-  ]
+  ],
+  "swimWeights": {
+    "individual": 5,
+    "relevo": 5
+  }
 };
