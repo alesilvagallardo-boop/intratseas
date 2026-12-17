@@ -18,8 +18,8 @@ window.TORNEO = {
       "p": "Pista de vóley",
       "t": "08:35",
       "d": 15,
-      "a": "1.º A",
-      "b": "2.º A"
+      "a": "1.º A (Jimena C., Rima D., Jacobo M., Ángel N., Luis O.)",
+      "b": "2.º A (Israel V., Alejandro S., Álvaro E., Alejandro H., Rubén R., Víctor M., David G., Sonia V., Salvador C.)"
     },
     {
       "id": "B0",
@@ -27,8 +27,8 @@ window.TORNEO = {
       "p": "Pista de baloncesto",
       "t": "08:35",
       "d": 15,
-      "a": "1.º B",
-      "b": "2.º B"
+      "a": "1.º B (Samuel C., Nicolás M., Aitor R., Antonio S., Amador G.)",
+      "b": "2.º B (Juan Antonio H., Andrés R., Nicolás D., Álvaro R., Nacho M., Nicolás R.)"
     },
     {
       "id": "V1",
@@ -36,8 +36,8 @@ window.TORNEO = {
       "p": "Pista de vóley",
       "t": "08:55",
       "d": 15,
-      "a": "1.º B",
-      "b": "2.º B"
+      "a": "1.º B (Bianca G., Adrián M., Paula P., Aitor R., Carlota S.)",
+      "b": "2.º B (Juan Antonio H., Andrés R., Nicolás D., Álvaro R., Nacho M., Diana S., Antonio R., José Luis L.)"
     },
     {
       "id": "B1",
@@ -45,8 +45,8 @@ window.TORNEO = {
       "p": "Pista de baloncesto",
       "t": "08:55",
       "d": 15,
-      "a": "1.º A",
-      "b": "2.º A"
+      "a": "1.º A (Aitor C., Daniel G., Ángel N., Pablo G.)",
+      "b": "2.º A (Israel V., Alejandro S., Álvaro E., Alejandro H., Rubén R., Víctor M.)"
     },
     {
       "id": "V2",
@@ -54,8 +54,8 @@ window.TORNEO = {
       "p": "Pista de vóley",
       "t": "09:15",
       "d": 15,
-      "a": "1.º A",
-      "b": "2.º B"
+      "a": "1.º A (Jimena C., Rima D., Jacobo M., Ángel N., Luis O.)",
+      "b": "2.º B (Juan Antonio H., Andrés R., Nicolás D., Álvaro R., Nacho M., Diana S., Antonio R., José Luis L.)"
     },
     {
       "id": "B2",
@@ -63,8 +63,8 @@ window.TORNEO = {
       "p": "Pista de baloncesto",
       "t": "09:15",
       "d": 15,
-      "a": "1.º B",
-      "b": "2.º A"
+      "a": "1.º B (Samuel C., Nicolás M., Aitor R., Antonio S., Amador G.)",
+      "b": "2.º A (Israel V., Alejandro S., Álvaro E., Alejandro H., Rubén R., Víctor M.)"
     },
     {
       "id": "V3",
@@ -72,8 +72,8 @@ window.TORNEO = {
       "p": "Pista de vóley",
       "t": "09:35",
       "d": 15,
-      "a": "1.º B",
-      "b": "2.º A"
+      "a": "1.º B (Bianca G., Adrián M., Paula P., Aitor R., Carlota S.)",
+      "b": "2.º A (Israel V., Alejandro S., Álvaro E., Alejandro H., Rubén R., Víctor M., David G., Sonia V., Salvador C.)"
     },
     {
       "id": "B3",
@@ -81,8 +81,8 @@ window.TORNEO = {
       "p": "Pista de baloncesto",
       "t": "09:35",
       "d": 15,
-      "a": "1.º A",
-      "b": "2.º B"
+      "a": "1.º A (Aitor C., Daniel G., Ángel N., Pablo G.)",
+      "b": "2.º B (Juan Antonio H., Andrés R., Nicolás D., Álvaro R., Nacho M., Nicolás R.)"
     },
     {
       "id": "P00",
@@ -90,8 +90,8 @@ window.TORNEO = {
       "p": "Pista 1",
       "t": "10:00",
       "d": 15,
-      "a": "1-05",
-      "b": "2-06"
+      "a": "Pablo G. y Diego S. (1-05)",
+      "b": "Nacho M. y David G. (2-06)"
     },
     {
       "id": "P01",
@@ -99,8 +99,8 @@ window.TORNEO = {
       "p": "Pista 2",
       "t": "10:00",
       "d": 15,
-      "a": "1-10",
-      "b": "2-10"
+      "a": "Adrián M. y Hugo G. (1-10)",
+      "b": "Iván E. y Diana S. (2-10)"
     },
     {
       "id": "P02",
@@ -108,8 +108,8 @@ window.TORNEO = {
       "p": "Pista 3",
       "t": "10:00",
       "d": 15,
-      "a": "1-08",
-      "b": "2-04"
+      "a": "Adrián C. y Bianca G. (1-08)",
+      "b": "Sonia V. y Salvador C. (2-04)"
     },
     {
       "id": "P10",
@@ -117,8 +117,8 @@ window.TORNEO = {
       "p": "Pista 1",
       "t": "10:18",
       "d": 15,
-      "a": "1-04",
-      "b": "2-09"
+      "a": "Jacobo M. y Antonio S. (1-04)",
+      "b": "Álvaro E. y Álvaro R. (2-09)"
     },
     {
       "id": "P11",
@@ -126,8 +126,8 @@ window.TORNEO = {
       "p": "Pista 2",
       "t": "10:18",
       "d": 15,
-      "a": "1-02",
-      "b": "2-07"
+      "a": "Aitor R. y Ángel N. (1-02)",
+      "b": "Antonio R. y Alejandro H. (2-07)"
     },
     {
       "id": "P12",
@@ -135,8 +135,8 @@ window.TORNEO = {
       "p": "Pista 3",
       "t": "10:18",
       "d": 15,
-      "a": "1-09",
-      "b": "2-05"
+      "a": "Rayane B. e Israel E. (1-09)",
+      "b": "Andrés R. y Alejandro S. (2-05)"
     },
     {
       "id": "P20",
@@ -144,8 +144,8 @@ window.TORNEO = {
       "p": "Pista 1",
       "t": "10:36",
       "d": 15,
-      "a": "1-11",
-      "b": "2-06"
+      "a": "Nicolás M. y Amador G. (1-11)",
+      "b": "Nacho M. y David G. (2-06)"
     },
     {
       "id": "P21",
@@ -153,8 +153,8 @@ window.TORNEO = {
       "p": "Pista 2",
       "t": "10:36",
       "d": 15,
-      "a": "1-06",
-      "b": "2-04"
+      "a": "Aitor C. y Daniel G. (1-06)",
+      "b": "Sonia V. y Salvador C. (2-04)"
     },
     {
       "id": "P22",
@@ -162,8 +162,8 @@ window.TORNEO = {
       "p": "Pista 3",
       "t": "10:36",
       "d": 15,
-      "a": "1-01",
-      "b": "2-01"
+      "a": "Carlota S. y Jimena C. (1-01)",
+      "b": "Juan Antonio H. e Israel V. (2-01)"
     },
     {
       "id": "P30",
@@ -171,8 +171,8 @@ window.TORNEO = {
       "p": "Pista 1",
       "t": "10:54",
       "d": 15,
-      "a": "1-03",
-      "b": "2-03"
+      "a": "Hugo B. y Javier B. (1-03)",
+      "b": "Nicolás D. y Víctor M. (2-03)"
     },
     {
       "id": "P31",
@@ -180,8 +180,8 @@ window.TORNEO = {
       "p": "Pista 2",
       "t": "10:54",
       "d": 15,
-      "a": "1-12",
-      "b": "2-02"
+      "a": "Luis O. y Samuel Z. (1-12)",
+      "b": "José Luis L. y Rubén R. (2-02)"
     },
     {
       "id": "P32",
@@ -189,8 +189,8 @@ window.TORNEO = {
       "p": "Pista 3",
       "t": "10:54",
       "d": 15,
-      "a": "1-07",
-      "b": "2-08"
+      "a": "Eva S. y Samuel C. (1-07)",
+      "b": "Nicolás R. y Fernando R. (2-08)"
     },
     {
       "id": "P40",
@@ -198,8 +198,8 @@ window.TORNEO = {
       "p": "Pista 1",
       "t": "11:12",
       "d": 15,
-      "a": "1-05",
-      "b": "2-07"
+      "a": "Pablo G. y Diego S. (1-05)",
+      "b": "Antonio R. y Alejandro H. (2-07)"
     },
     {
       "id": "P41",
@@ -207,8 +207,8 @@ window.TORNEO = {
       "p": "Pista 2",
       "t": "11:12",
       "d": 15,
-      "a": "1-08",
-      "b": "2-10"
+      "a": "Adrián C. y Bianca G. (1-08)",
+      "b": "Iván E. y Diana S. (2-10)"
     },
     {
       "id": "P42",
@@ -216,8 +216,8 @@ window.TORNEO = {
       "p": "Pista 3",
       "t": "11:12",
       "d": 15,
-      "a": "1-10",
-      "b": "2-01"
+      "a": "Adrián M. y Hugo G. (1-10)",
+      "b": "Juan Antonio H. e Israel V. (2-01)"
     },
     {
       "id": "P50",
@@ -225,8 +225,8 @@ window.TORNEO = {
       "p": "Pista 1",
       "t": "11:30",
       "d": 15,
-      "a": "1-04",
-      "b": "2-05"
+      "a": "Jacobo M. y Antonio S. (1-04)",
+      "b": "Andrés R. y Alejandro S. (2-05)"
     },
     {
       "id": "P51",
@@ -234,8 +234,8 @@ window.TORNEO = {
       "p": "Pista 2",
       "t": "11:30",
       "d": 15,
-      "a": "1-02",
-      "b": "2-09"
+      "a": "Aitor R. y Ángel N. (1-02)",
+      "b": "Álvaro E. y Álvaro R. (2-09)"
     },
     {
       "id": "P52",
@@ -243,8 +243,8 @@ window.TORNEO = {
       "p": "Pista 3",
       "t": "11:30",
       "d": 15,
-      "a": "1-09",
-      "b": "2-02"
+      "a": "Rayane B. e Israel E. (1-09)",
+      "b": "José Luis L. y Rubén R. (2-02)"
     },
     {
       "id": "P60",
@@ -252,8 +252,8 @@ window.TORNEO = {
       "p": "Pista 1",
       "t": "11:48",
       "d": 15,
-      "a": "1-11",
-      "b": "2-08"
+      "a": "Nicolás M. y Amador G. (1-11)",
+      "b": "Nicolás R. y Fernando R. (2-08)"
     },
     {
       "id": "P61",
@@ -261,8 +261,8 @@ window.TORNEO = {
       "p": "Pista 2",
       "t": "11:48",
       "d": 15,
-      "a": "1-01",
-      "b": "2-07"
+      "a": "Carlota S. y Jimena C. (1-01)",
+      "b": "Antonio R. y Alejandro H. (2-07)"
     },
     {
       "id": "P62",
@@ -270,8 +270,8 @@ window.TORNEO = {
       "p": "Pista 3",
       "t": "11:48",
       "d": 15,
-      "a": "1-06",
-      "b": "2-01"
+      "a": "Aitor C. y Daniel G. (1-06)",
+      "b": "Juan Antonio H. e Israel V. (2-01)"
     },
     {
       "id": "P70",
@@ -279,8 +279,8 @@ window.TORNEO = {
       "p": "Pista 1",
       "t": "12:06",
       "d": 15,
-      "a": "1-07",
-      "b": "2-03"
+      "a": "Eva S. y Samuel C. (1-07)",
+      "b": "Nicolás D. y Víctor M. (2-03)"
     },
     {
       "id": "P71",
@@ -288,8 +288,8 @@ window.TORNEO = {
       "p": "Pista 2",
       "t": "12:06",
       "d": 15,
-      "a": "1-12",
-      "b": "2-09"
+      "a": "Luis O. y Samuel Z. (1-12)",
+      "b": "Álvaro E. y Álvaro R. (2-09)"
     },
     {
       "id": "P72",
@@ -297,8 +297,8 @@ window.TORNEO = {
       "p": "Pista 3",
       "t": "12:06",
       "d": 15,
-      "a": "1-03",
-      "b": "2-02"
+      "a": "Hugo B. y Javier B. (1-03)",
+      "b": "José Luis L. y Rubén R. (2-02)"
     },
     {
       "id": "M0",
@@ -306,8 +306,8 @@ window.TORNEO = {
       "p": "Pista compartida",
       "t": "12:30",
       "d": 8,
-      "a": "1.º A",
-      "b": "2.º A"
+      "a": "1.º A (Hugo B., Jimena C., Israel E., Pablo G., Luis O.)",
+      "b": "2.º A (Iván E., David G., Fernando R., Andrés R., Antonio R., Nicolás R., Diana S., Salvador C.)"
     },
     {
       "id": "M1",
@@ -315,8 +315,8 @@ window.TORNEO = {
       "p": "Pista compartida",
       "t": "12:40",
       "d": 8,
-      "a": "1.º B",
-      "b": "2.º B"
+      "a": "1.º B (Adrián C., Rima D., Bianca G., Paula P.)",
+      "b": "2.º B (Juan Antonio H., Israel V., Rubén R., Álvaro R., Alejandro H., Álvaro E., Nicolás D., Alejandro S.)"
     },
     {
       "id": "M2",
@@ -324,8 +324,8 @@ window.TORNEO = {
       "p": "Pista compartida",
       "t": "12:50",
       "d": 8,
-      "a": "1.º A",
-      "b": "2.º B"
+      "a": "1.º A (Hugo B., Jimena C., Israel E., Pablo G., Luis O.)",
+      "b": "2.º B (Juan Antonio H., Israel V., Rubén R., Álvaro R., Alejandro H., Álvaro E., Nicolás D., Alejandro S.)"
     },
     {
       "id": "M3",
@@ -333,8 +333,8 @@ window.TORNEO = {
       "p": "Pista compartida",
       "t": "13:00",
       "d": 8,
-      "a": "1.º B",
-      "b": "2.º A"
+      "a": "1.º B (Adrián C., Rima D., Bianca G., Paula P.)",
+      "b": "2.º A (Iván E., David G., Fernando R., Andrés R., Antonio R., Nicolás R., Diana S., Salvador C.)"
     },
     {
       "id": "F0",
@@ -342,8 +342,8 @@ window.TORNEO = {
       "p": "Pista compartida",
       "t": "13:15",
       "d": 8,
-      "a": "1.º A",
-      "b": "2.º A"
+      "a": "1.º A (Hugo B., Jimena C., Aitor C., Israel E., Pablo G.)",
+      "b": "2.º A (Iván E., David G., Fernando R., Andrés R., Antonio R., Nicolás R., Diana S., Salvador C.)"
     },
     {
       "id": "F1",
@@ -351,8 +351,8 @@ window.TORNEO = {
       "p": "Pista compartida",
       "t": "13:25",
       "d": 8,
-      "a": "1.º B",
-      "b": "2.º B"
+      "a": "1.º B (Adrián C., Samuel C., Daniel G., Amador G.)",
+      "b": "2.º B (Juan Antonio H., Israel V., Rubén R., Álvaro R., Alejandro H., Álvaro E., Nicolás D., Alejandro S.)"
     },
     {
       "id": "F2",
@@ -360,8 +360,8 @@ window.TORNEO = {
       "p": "Pista compartida",
       "t": "13:35",
       "d": 8,
-      "a": "1.º A",
-      "b": "2.º B"
+      "a": "1.º A (Hugo B., Jimena C., Aitor C., Israel E., Pablo G.)",
+      "b": "2.º B (Juan Antonio H., Israel V., Rubén R., Álvaro R., Alejandro H., Álvaro E., Nicolás D., Alejandro S.)"
     },
     {
       "id": "F3",
@@ -369,8 +369,8 @@ window.TORNEO = {
       "p": "Pista compartida",
       "t": "13:45",
       "d": 8,
-      "a": "1.º B",
-      "b": "2.º A"
+      "a": "1.º B (Adrián C., Samuel C., Daniel G., Amador G.)",
+      "b": "2.º A (Iván E., David G., Fernando R., Andrés R., Antonio R., Nicolás R., Diana S., Salvador C.)"
     }
   ],
   "blocks": [
