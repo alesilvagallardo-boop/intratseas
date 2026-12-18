@@ -1,1 +1,1 @@
-window.RESULTADOS = {"partidos": {}, "extras": {}, "updated": null};
+window.RESULTADOS = {"partidos":{"V0":[0,2],"B0":[10,8],"V1":[0,2],"B1":[9,16],"V2":[1,2],"B2":[10,15]},"extras":{"participacion":{"Voleibol":[12,12],"Baloncesto":[9,10],"Pádel":[4,0]},"animacion":[4,0],"companerismo":[4,1]},"updated":"2026-12-18T09:30:04.958Z"};
